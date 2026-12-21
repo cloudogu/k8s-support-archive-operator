@@ -1,6 +1,6 @@
 # Set these to the desired values
 ARTIFACT_ID=k8s-support-archive-operator
-VERSION=1.1.2
+VERSION=1.1.3
 IMAGE=cloudogu/${ARTIFACT_ID}:${VERSION}
 GOTAG=1.27.5
 MAKEFILES_VERSION=10.11.1
