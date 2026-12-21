@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Added
 - [#34] add german translation for usage.md
+### Security
+- [#36] Update Go to 1.27.5 to fix CVE-2026-111943
 
 ## [v1.1.2] - 2026-06-08
 ### Fixed
